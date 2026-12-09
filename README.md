@@ -1,8 +1,16 @@
 # YSMediaCore
 
-\<p align="center">   \<strong>Browse. Preview. Import.\</strong>   \<br>   A smarter media browsing experience for Adobe After Effects. \</p>
+<p align="center">
+  <strong>Browse. Preview. Import.</strong>
+  <br>
+  A smarter media browsing experience for Adobe After Effects.
+</p>
 
-\<p align="center">   \<img src="https\://imhow g.shields.io/badge/Adobe-After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" alt="After Effects">   \<img src="[https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=for-the-badge](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=for-the-badge)" alt="Platforms">   \<img src="[https://img.shields.io/badge/Extension-CEP-purple?style=for-the-badge](https://img.shields.io/badge/Extension-CEP-purple?style=for-the-badge)" alt="CEP Extension"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Adobe-After%20Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white" alt="After Effects">
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20macOS-blue?style=for-the-badge" alt="Platforms">
+  <img src="https://img.shields.io/badge/Extension-CEP-purple?style=for-the-badge" alt="CEP Extension">
+</p>
 
 ---
 
@@ -13,6 +21,8 @@
 It helps streamline your creative workflow by allowing you to browse folders, preview video and audio files, customize your workspace, and import media directly into After Effects — all from one convenient panel.
 
 No more constantly switching between windows to find your assets.
+
+---
 
 ## Features
 
@@ -85,11 +95,8 @@ No more constantly switching between windows to find your assets.
 ### macOS
 
 1. Download or clone this repository.
-
 2. Open Terminal.
-
 3. Navigate to the downloaded project folder.
-
 4. Run:
 
    ```bash
@@ -97,7 +104,6 @@ No more constantly switching between windows to find your assets.
    ```
 
 5. Restart Adobe After Effects.
-
 6. Navigate to:
 
    `Window → Extensions → YSMediaCore`
@@ -106,16 +112,16 @@ No more constantly switching between windows to find your assets.
 
 ## Usage Guide
 
-| Action               | Function                       |
-| -------------------- | ------------------------------ |
-| Back                 | Return to the previous folder  |
-| Forward              | Navigate to the next folder    |
-| Click folder path    | Navigate to a parent folder    |
-| Select folder        | Browse its contents            |
-| Hover over video     | Scrub through the preview      |
-| Hover over audio     | Preview the audio timeline     |
-| Click audio          | Play / Pause                   |
-| Double-click media   | Import into Project panel      |
+| Action | Function |
+|---|---|
+| Back | Return to the previous folder |
+| Forward | Navigate to the next folder |
+| Click folder path | Navigate to a parent folder |
+| Select folder | Browse its contents |
+| Hover over video | Scrub through the preview |
+| Hover over audio | Preview the audio timeline |
+| Click audio | Play / Pause |
+| Double-click media | Import into Project panel |
 | Shift + Double-click | Import into active composition |
 
 ### Settings
@@ -161,18 +167,18 @@ Adjust the zoom amount from 100% to 200%, or disable it completely.
 
 YSMediaCore includes several options for creating a personalized workspace.
 
-| Customization      | Description                        |
-| ------------------ | ---------------------------------- |
-| Appearance Presets | Choose from 7 built-in styles      |
-| Accent Color       | Customize interface highlights     |
-| Background Color   | Change the background              |
-| Panel Color        | Customize panel appearance         |
-| Text Color         | Adjust text appearance             |
-| Corner Roundness   | Control interface shape            |
-| Background Media   | Use images, GIFs or looping videos |
-| Background Blur    | Adjust background blur             |
-| Background Dim     | Control background brightness      |
-| My Presets         | Save and reuse custom appearances  |
+| Customization | Description |
+|---|---|
+| Appearance Presets | Choose from 7 built-in styles |
+| Accent Color | Customize interface highlights |
+| Background Color | Change the background |
+| Panel Color | Customize panel appearance |
+| Text Color | Adjust text appearance |
+| Corner Roundness | Control interface shape |
+| Background Media | Use images, GIFs or looping videos |
+| Background Blur | Adjust background blur |
+| Background Dim | Control background brightness |
+| My Presets | Save and reuse custom appearances |
 
 ### Saving Custom Presets
 
@@ -288,4 +294,8 @@ If you encounter an issue or have an idea that could improve YSMediaCore, feel f
 
 ---
 
-\<p align="center">   \<strong>YSMediaCore\</strong>   \<br>   \<sub>Make your creative workflow smoother.\</sub> \</p>
+<p align="center">
+  <strong>YSMediaCore</strong>
+  <br>
+  <sub>Make your creative workflow smoother.</sub>
+</p>
